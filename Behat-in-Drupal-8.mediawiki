@@ -1,0 +1,33 @@
+1) Install 'drupal extension' using composer:
+   composer require drupal/drupal-extension
+
+2) Create tests directory, for ex: behat-test
+
+3) Create one link to executable behat file
+   ln -s ../vendor/bin/behat behat
+
+4) Init behat:
+   ./behat --init
+
+5) Create behat.yml with the next config:
+  default:
+  suites:
+    default:
+      contexts:
+        - FeatureContext
+        - Drupal\DrupalExtension\Context\DrupalContext
+        - Drupal\DrupalExtension\Context\MinkContext
+  extensions:
+    Behat\MinkExtension:
+      goutte: ~
+      selenium2: ~
+      base_url: [PROJECT-URL]
+    Drupal\DrupalExtension:
+      blackbox: ~
+      api_driver: 'drupal'
+      drush:
+        alias: 'local'
+      drupal:
+        drupal_root: '[PROJECT-WEB-PATH-ROOT]'
+      region_map:
+        footer: "#footer"
