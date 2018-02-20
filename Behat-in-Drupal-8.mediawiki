@@ -6,8 +6,26 @@
 3) Create one link to executable behat file
    ln -s vendor/bin/behat behat
 
-4) Init behat:
-   ./behat --init
+4) Edit behat file and give execution permissions:
+    echo "--------------------"
+    echo "- Running DE tests -"
+    echo "--------------------"
+    vendor/bin/behat
+    echo "DONE."
+    
+    echo "--------------------"
+    echo "- Running EN tests -"
+    echo "--------------------"
+    vendor/bin/behat -p en
+    echo "DONE."
+    
+    echo "--------------------"
+    echo "- Running FR tests -"
+    echo "--------------------"
+    vendor/bin/behat -p fr
+    echo "DONE."
+
+<code> chmod +x behat </code>
 
 5) Create behat.yml with the next config:
   default:
