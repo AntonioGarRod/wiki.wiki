@@ -58,3 +58,65 @@
         goutte: ~
         selenium2: ~
         base_url: [FR-PROJECT-URL]
+
+6) Create tests feature files inside of feature folder, for example:
+<code>
+@api
+Feature: [DE] SBB-Immobilien Automatic tests
+
+  Scenario: Anonymous users can access to 'Regionen im Fokus' page
+    Given I am an anonymous user
+    When I visit 'regions-in-focus'
+    Then I should see the text 'Unsere Investitionsschwerpunkte liegen an besten Lagen'
+
+  Scenario: Anonymous users can access to 'Kaufen' page
+    Given I am an anonymous user
+    When I visit 'kaufen'
+    Then I should see the text 'Attraktive Kaufobjekte in der ganzen'
+
+  Scenario: Anonymous users can access to 'Mieten Gastronomie' page
+    Given I am an anonymous user
+    When I visit 'mieten/gastronomie'
+    Then I should see the text 'Steigen Sie mit neuen Ideen bei uns ein.'
+
+  Scenario: Anonymous users can access to 'Mieten Buero' page
+    Given I am an anonymous user
+    When I visit 'mieten/buero'
+    Then I should see the text 'Stellen Sie mit uns die Weichen für die Zukunft.'
+
+  Scenario: Anonymous users can access to 'Mieten Wohnen' page
+    Given I am an anonymous user
+    When I visit 'mieten/wohnen'
+    Then I should see the text 'Modernes Wohnen in lebendigen Quartieren.'
+
+  Scenario: Anonymous users can access to 'Organisation kernkompetenzen' page
+    Given I am an anonymous user
+    When I visit 'organisation-kernkompetenzen'
+    Then I should see the text 'Die Kernkompetenzen von SBB Immobilien.'
+
+  Scenario: Anonymous users can access to 'Portfolios' page
+    Given I am an anonymous user
+    When I visit 'portfolios'
+    Then I should see the text 'SBB Immobilien wird über drei Portfolios gesteuert'
+
+  Scenario: Anonymous users can access to 'Ueber uns Themen' page
+    Given I am an anonymous user
+    When I visit 'ueber-uns/themen'
+    Then I should see the text 'Preisgünstiger Wohnungsbau SBB.'
+
+  Scenario: Anonymous users can access to 'Preisgünstiger Wohnungsbau' page
+    Given I am an anonymous user
+    When I visit 'ueber-uns/themen/preisguenstiger-wohnungsbau'
+    Then I should see the text 'Die SBB ist bereits heute im preisgünstigen Wohnungsbau'
+
+  Scenario: Anonymous users can access to 'Kontakt' page
+    Given I am an anonymous user
+    When I visit 'ueber-uns/kontakt-aufnehmen'
+    Then I should see the text 'Haben Sie Fragen und Anregungen? Wir freuen uns über Ihre Nachricht!'
+
+  Scenario: Anonymous users can access to 'Smart city' page
+    Given I am an anonymous user
+    When I visit 'smart-city'
+    Then I should see the text 'Smart City – nächster Halt: Zukunft.'
+
+</code>
