@@ -60,9 +60,8 @@
         base_url: [FR-PROJECT-URL]
 
 6) Create tests feature files inside of feature folder, for example:
-<code>
-@api
-Feature: [DE] SBB-Immobilien Automatic tests
+  @api
+  Feature: [DE] SBB-Immobilien Automatic tests
 
   Scenario: Anonymous users can access to 'Regionen im Fokus' page
     Given I am an anonymous user
@@ -118,5 +117,3 @@ Feature: [DE] SBB-Immobilien Automatic tests
     Given I am an anonymous user
     When I visit 'smart-city'
     Then I should see the text 'Smart City – nächster Halt: Zukunft.'
-
-</code>
