@@ -10,53 +10,51 @@
    ./behat --init
 
 5) Create behat.yml with the next config:
- default:
-  suites:
-    default:
-      paths:
-        features: 'features/DE'
-        bootstrap: 'features/bootstrap'
-      contexts:
-        - FeatureContext
-        - Drupal\DrupalExtension\Context\DrupalContext
-        - Drupal\DrupalExtension\Context\MinkContext
-        - Drupal\DrupalExtension\Context\MessageContext
-        - Drupal\DrupalExtension\Context\MinkContext
-  extensions:
-    Behat\MinkExtension:
-      goutte: ~
-      selenium2: ~
-      base_url: [DE-PROJECT-URL]
-    Drupal\DrupalExtension:
-      blackbox: ~
-      api_driver: 'drupal'
-      drupal:
-        drupal_root: '[PROJECT-DRUPAL-ROOT]'
-      region_map:
-        header: "#header"
-        main: "main[role=main]"
-        footer: "#footer"
-
-en:
-  suites:
-    default:
-      paths:
-        features: 'features/EN'
-        bootstrap: 'features/bootstrap'
-  extensions:
-    Behat\MinkExtension:
-      goutte: ~
-      selenium2: ~
-      base_url: [EN-PROJECT-URL]
-
-fr:
-  suites:
-    default:
-      paths:
-        features: 'features/FR'
-        bootstrap: 'features/bootstrap'
-  extensions:
-    Behat\MinkExtension:
-      goutte: ~
-      selenium2: ~
-      base_url: [FR-PROJECT-URL]
+  default:
+    suites:
+      default:
+        paths:
+          features: 'features/DE'
+          bootstrap: 'features/bootstrap'
+        contexts:
+          - FeatureContext
+          - Drupal\DrupalExtension\Context\DrupalContext
+          - Drupal\DrupalExtension\Context\MinkContext
+          - Drupal\DrupalExtension\Context\MessageContext
+          - Drupal\DrupalExtension\Context\MinkContext
+    extensions:
+      Behat\MinkExtension:
+        goutte: ~
+        selenium2: ~
+        base_url: [DE-PROJECT-URL]
+      Drupal\DrupalExtension:
+        blackbox: ~
+        api_driver: 'drupal'
+        drupal:
+          drupal_root: '[PROJECT-DRUPAL-ROOT]'
+        region_map:
+          header: "#header"
+          main: "main[role=main]"
+          footer: "#footer"
+  en:
+    suites:
+      default:
+        paths:
+          features: 'features/EN'
+          bootstrap: 'features/bootstrap'
+    extensions:
+      Behat\MinkExtension:
+        goutte: ~
+        selenium2: ~
+        base_url: [EN-PROJECT-URL]
+  fr:
+    suites:
+      default:
+        paths:
+          features: 'features/FR'
+          bootstrap: 'features/bootstrap'
+    extensions:
+      Behat\MinkExtension:
+        goutte: ~
+        selenium2: ~
+        base_url: [FR-PROJECT-URL]
