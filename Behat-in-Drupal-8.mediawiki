@@ -7,6 +7,7 @@
    ln -s vendor/bin/behat behat
 
 4) Edit behat file and give execution permissions:
+        
     echo "--------------------"
     echo "- Running DE tests -"
     echo "--------------------"
@@ -78,6 +79,7 @@
         base_url: [FR-PROJECT-URL]
 
 6) Create tests feature files inside of feature folder, for example:
+  
   @api  
   Feature: [DE] SBB-Immobilien Automatic tests
     
