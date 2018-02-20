@@ -1,13 +1,10 @@
 1) Install 'drupal extension' using composer:
    composer require drupal/drupal-extension
 
-2) Create tests directory, for ex: behat-test
+2) Create tests directory, for ex: features
 
-3) Create one link to executable behat file
-   ln -s vendor/bin/behat behat
-
-4) Edit behat file and give execution permissions:
-        
+3) Create behat file
+    
     echo "--------------------"
     echo "- Running DE tests -"
     echo "--------------------"
@@ -26,7 +23,8 @@
     vendor/bin/behat -p fr
     echo "DONE."
 
-<code> chmod +x behat </code>
+4) Give behat file execution permissions:
+    chmod +x behat
 
 5) Create behat.yml with the next config:
   default:
