@@ -1,9 +1,13 @@
 1) Install xdebug:
 * 'sudo apt install php-xdebug' on linux systems
 * add xdebug settings on php.ini (on server or vagrant):
+
 `[Xdebug]`
+
 `xdebug.remote_enable=1`
+
 `xdebug.remote_host=localhost`
+
 `xdebug.remote_port=9000`
 
 2) Config PHPStorm:
