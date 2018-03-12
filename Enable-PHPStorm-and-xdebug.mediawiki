@@ -2,8 +2,11 @@
 * 'sudo apt install php-xdebug' on linux systems
 * add xdebug settings on php.ini (on server or vagrant):
 
-<code>[Xdebug]
-xdebug.remote_enable=1</code>
+<code>
+[Xdebug]
+
+xdebug.remote_enable=1
+</code>
 
 `xdebug.remote_host=localhost`
 
