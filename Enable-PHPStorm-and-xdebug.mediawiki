@@ -3,7 +3,7 @@
 * add xdebug settings on php.ini (on server or vagrant):
 
 <code>
-[Xdebug]
+[Xdebug]<br>
 xdebug.remote_enable=1
 </code>
 
