@@ -3,6 +3,7 @@
 * add xdebug settings on php.ini (on server or vagrant):
 
 `[Xdebug]
+
 xdebug.remote_enable=1`
 
 `xdebug.remote_host=localhost`
