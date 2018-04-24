@@ -2,13 +2,19 @@
 * 'sudo apt install php-xdebug' on linux systems
 * add xdebug settings on php.ini (on server or vagrant):
 
-`[Xdebug]`
+[Xdebug]
+zend_extension="/usr/lib/php/20151012/xdebug.so"
+xdebug.remote_enable=1
+xdebug.remote_handler=dbgp
+xdebug.max_nesting_level=4000
+xdebug.remote_host=192.168.56.1
+xdebug.remote_port=9000
+xdebug.remote_log=/home/vagrant/logs/xdebug.log
+xdebug.idekey=PHPSTORM
+xdebug.profiler_enable = 0
+xdebug.profiler_enable_trigger = 1
+xdebug.profiler_output_dir = /home/vagrant/xdebug/profiler
 
-`xdebug.remote_enable=1`
-
-`xdebug.remote_host=localhost`
-
-`xdebug.remote_port=9000`
 
 ## Config PHPStorm:
 * File > Settings
