@@ -1,0 +1,94 @@
+Source webs:
+* https://gist.github.com/sveggiani/10b6edd899412d6bdadd23c20607cf79
+* https://www.drupal.org/docs/develop/development-tools/configuring-visual-studio-code
+* https://www.drupal.org/docs/develop/development-tools/configuring-vscode
+
+
+launch.json file settings: 
+ 
+  // Use IntelliSense para saber los atributos posibles.
+  // Mantenga el puntero para ver las descripciones de los existentes atributos
+  // Para más información, visite: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "php",
+      "request": "launch",
+      "name": "Listen for XDebug",
+      "port": 9000,
+      "pathMappings": {
+        "/home/vagrant/public_html/europaallee.ch": "${workspaceFolder}",
+      },
+    },
+    {
+      "name": "Launch currently open script",
+      "type": "php",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${fileDirname}",
+      "port": 9000
+    }
+  ]
+
+
+User settings file:
+
+  "css.validate": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "editor.tabSize": 2,
+  "editor.renderWhitespace": "boundary",
+  "files.trimTrailingWhitespace": true,
+  "telemetry.enableTelemetry": false,
+  "editor.autoIndent": true,
+  "editor.insertSpaces": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": false,
+  "editor.wordWrapColumn": 80,
+  "editor.wordWrap": "off",
+  "editor.detectIndentation": true,
+  "files.associations": {
+    "*.inc": "php",
+    "*.module": "php",
+    "*.install": "php",
+    "*.theme": "php",
+    "*.tpl.php": "php",
+    "*.test": "php",
+    "*.php": "php",
+    "*.html": "twig"
+  },
+  "emmet.includeLanguages": {
+    "twig": "html"
+  },
+  "html.format.enable": true,
+  "html.format.wrapLineLength": 80,
+  "workbench.colorTheme": "Monokai Dimmed",
+  /* PHP validation*/
+  "php.validate.enable": true,
+  "php.validate.executablePath": "/path/to/php",
+  "php.validate.run": "onType",
+  /* PHP Docblocks*/
+  "php-docblocker.gap": true,
+  "php-docblocker.useShortNames": true,
+  /* PHPCS */
+  "phpcs.enable": true,
+  "phpcs.standard": "/home/vagrant/.composer/vendor/drupal/coder/coder_sniffer/Drupal/ruleset.xml",
+  "phpcs.extensions": "php,module,inc,install,test,profile,theme",
+  /* Empty Indent */
+  "emptyIndent.removeIndent": true,
+  "emptyIndent.highlightIndent": false,
+  "emptyIndent.highlightColor": "rgba(246,36,89,0.6)",
+  /* Crane php intellisense */
+  "crane.showStatusBarBugReportLink": false,
+  /* Ignore some D8 paths */
+  "crane.ignoredPaths": [
+    "sites/default/files/*",
+    "vendor/*",
+    "core/themes/*",
+    "core/tests/*",
+    "core/scripts/*",
+    "core/profiles/*",
+    "core/misc/*",
+    "core/assets/vendor/*",
+    "themes/*",
+    "sites/*"
+  ]
